@@ -1,0 +1,14 @@
+C:\Users\HP\projects\FirstCsharpApp\bin\Debug\net10.0\FirstCsharpApp.exe
+C:\Users\HP\projects\FirstCsharpApp\bin\Debug\net10.0\FirstCsharpApp.deps.json
+C:\Users\HP\projects\FirstCsharpApp\bin\Debug\net10.0\FirstCsharpApp.runtimeconfig.json
+C:\Users\HP\projects\FirstCsharpApp\bin\Debug\net10.0\FirstCsharpApp.dll
+C:\Users\HP\projects\FirstCsharpApp\bin\Debug\net10.0\FirstCsharpApp.pdb
+C:\Users\HP\projects\FirstCsharpApp\obj\Debug\net10.0\FirstCsharpApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\projects\FirstCsharpApp\obj\Debug\net10.0\FirstCsharpApp.AssemblyInfoInputs.cache
+C:\Users\HP\projects\FirstCsharpApp\obj\Debug\net10.0\FirstCsharpApp.AssemblyInfo.cs
+C:\Users\HP\projects\FirstCsharpApp\obj\Debug\net10.0\FirstCsharpApp.csproj.CoreCompileInputs.cache
+C:\Users\HP\projects\FirstCsharpApp\obj\Debug\net10.0\FirstCsharpApp.dll
+C:\Users\HP\projects\FirstCsharpApp\obj\Debug\net10.0\refint\FirstCsharpApp.dll
+C:\Users\HP\projects\FirstCsharpApp\obj\Debug\net10.0\FirstCsharpApp.pdb
+C:\Users\HP\projects\FirstCsharpApp\obj\Debug\net10.0\FirstCsharpApp.genruntimeconfig.cache
+C:\Users\HP\projects\FirstCsharpApp\obj\Debug\net10.0\ref\FirstCsharpApp.dll
